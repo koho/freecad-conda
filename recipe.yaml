@@ -187,6 +187,7 @@ requirements:
     - xerces-c
     - yaml-cpp
     - zlib
+    - icu==78.3
 
     - if: win
       then:
