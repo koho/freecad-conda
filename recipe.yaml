@@ -165,7 +165,6 @@ requirements:
     - av
     - eigen
     - fmt
-    - fast_float
     - expat
     - freetype
     - hdf5
@@ -203,6 +202,7 @@ requirements:
         - libspnav
         - xorg-xproto
         - llvm-openmp
+        - fast_float==8.1.0
 
   run:
     - av
