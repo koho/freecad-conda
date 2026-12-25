@@ -165,6 +165,7 @@ requirements:
     - av
     - eigen
     - fmt
+    - fast_float
     - expat
     - freetype
     - hdf5
