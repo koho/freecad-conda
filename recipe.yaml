@@ -6,11 +6,11 @@ package:
   version: "${{ version }}"
 
 source:
-  git: https://github.com/FreeCAD/FreeCAD.git
-  rev: 617ea1ffc8ac11ea49d54b1aa63470def8b849c3
+  git: https://github.com/koho/FreeCAD.git
+  rev: 864fc070a87433dce0b14911cc24d9cfd0f20c67
 
 build:
-  number: 8
+  number: 9
   script:
     - if: unix
       then: |
