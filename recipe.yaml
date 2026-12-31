@@ -7,10 +7,10 @@ package:
 
 source:
   git: https://github.com/koho/FreeCAD.git
-  rev: 54330360e6db5bf15cfc176dcd444a775a872a9b
+  rev: 4c18f1395795781a2701f996a0c760167b7e558e
 
 build:
-  number: 13
+  number: 14
   script:
     - if: unix
       then: |
